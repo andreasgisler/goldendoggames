@@ -60,3 +60,10 @@ footer nav{ display:flex; gap:18px; justify-content:center; flex-wrap:wrap; marg
 /* Mehrere Spielkarten, Buttons mit Icon */
 .btn svg{ flex:none; }
 .gamecard + .gamecard{ margin-top:26px; }
+
+.phone video{ display:block; width:100%; border-radius:26px; aspect-ratio:390/844; object-fit:cover; }
+.newin{ display:grid; grid-template-columns:260px 1fr; gap:34px; align-items:center; }
+.newin .phone{ width:240px; margin:0 auto; }
+.newin .features{ grid-template-columns:1fr; gap:14px; }
+.newbadge{ display:inline-block; background:var(--gold); color:#4a2c00; font-weight:800; font-size:14px; padding:4px 14px; border-radius:999px; margin-bottom:8px; }
+@media (max-width:760px){ .newin{ grid-template-columns:1fr; } }
