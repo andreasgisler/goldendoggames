@@ -1,0 +1,19 @@
+/* Summit Rally */
+.sr-hero{ position:relative; text-align:center; padding:56px 20px 170px; color:#fff; overflow:hidden;
+  background:radial-gradient(circle at 72% 30%, rgba(255,214,120,.95) 0, rgba(255,170,80,.55) 9%, transparent 26%),
+             linear-gradient(180deg,#2a2a6a 0%,#7a3f7e 32%,#e0704a 62%,#ffb35a 100%); }
+.sr-hero::after{ content:''; position:absolute; left:-10%; right:-10%; bottom:-2px; height:150px;
+  background:radial-gradient(60% 120% at 22% 100%, #3f7a3a 60%, transparent 61%), radial-gradient(55% 110% at 82% 100%, #4f8a40 60%, transparent 61%),
+             linear-gradient(transparent 70%, #6b4a2c 70%); }
+.sr-hero .icon{ width:136px; border-radius:30px; box-shadow:0 14px 30px rgba(0,0,0,.35); position:relative; z-index:1; }
+.logo-sr{ position:relative; z-index:1; margin:16px 0 4px; font-family:"Lilita One","Baloo 2",sans-serif; line-height:.92; letter-spacing:.01em; }
+.logo-sr .l1{ display:block; font-size:clamp(54px,11vw,108px); color:#fff; text-shadow:0 .06em 0 #b3471f, 0 .12em 18px rgba(0,0,0,.25); }
+.logo-sr .l2{ display:inline-block; margin-top:.25em; font-size:clamp(26px,5vw,48px); color:#ffd23f; transform:rotate(-2deg); text-shadow:0 .06em 0 #8a3a12; }
+.sr-hero .lead{ color:#fff3e6; max-width:660px; margin:18px auto 0; position:relative; z-index:1; text-shadow:0 1px 2px rgba(0,0,0,.25); }
+.sr-hero .btns{ position:relative; z-index:1; }
+.wide-shots{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.wide-shots figure{ margin:0; }
+.wide-shots img{ display:block; width:100%; border-radius:18px; box-shadow:0 12px 30px rgba(0,0,0,.2); border:3px solid #ffb35a; }
+.wide-shots figcaption{ text-align:center; font-size:15px; font-weight:700; color:var(--soft); margin-top:8px; }
+
+.sr-hero .berge{ position:absolute; left:0; right:0; bottom:90px; width:100%; height:200px; opacity:.6; }
