@@ -1,0 +1,15 @@
+/* Goldie's Puppy Sort */
+.ps-hero{ position:relative; text-align:center; padding:56px 20px 150px; color:#fff; overflow:hidden;
+  background:radial-gradient(circle at 75% 22%, rgba(255,240,190,.9) 0, rgba(255,214,140,.4) 10%, transparent 28%), linear-gradient(180deg,#7fc7ef 0%,#a9dcf3 38%,#ffe9c2 72%,#ffd59a 100%); }
+.ps-hero::after{ content:''; position:absolute; left:-10%; right:-10%; bottom:-2px; height:130px;
+  background:radial-gradient(60% 120% at 25% 100%, #6fb54a 60%, transparent 61%), radial-gradient(55% 110% at 80% 100%, #5ea83f 60%, transparent 61%), linear-gradient(transparent 70%, #4f9a36 70%); }
+.ps-hero .icon{ width:136px; border-radius:30px; box-shadow:0 14px 30px rgba(94,55,25,.35); position:relative; z-index:1; }
+.logo-ps{ position:relative; z-index:1; margin:16px 0 4px; font-family:"Lilita One","Baloo 2",sans-serif; line-height:.95; }
+.logo-ps .l1{ display:block; font-size:clamp(44px,9vw,92px); color:#fff; text-shadow:0 .06em 0 #5e3719, 0 .12em 18px rgba(0,0,0,.2); }
+.logo-ps .l2{ display:inline-block; margin-top:.3em; font-size:clamp(22px,4.4vw,40px); color:#ffd23f; transform:rotate(-2deg); text-shadow:0 .06em 0 #8a4a12; }
+.ps-hero .lead{ color:#5e3719; max-width:660px; margin:18px auto 0; position:relative; z-index:1; font-weight:700; }
+.ps-hero .btns{ position:relative; z-index:1; }
+.tall-shots{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.tall-shots figure{ margin:0; }
+.tall-shots img{ display:block; width:100%; border-radius:22px; box-shadow:0 12px 30px rgba(0,0,0,.18); border:3px solid #ffcf5a; }
+.tall-shots figcaption{ text-align:center; font-size:15px; font-weight:700; color:var(--soft); margin-top:8px; }
