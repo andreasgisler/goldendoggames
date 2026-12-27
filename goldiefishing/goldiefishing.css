@@ -1,0 +1,15 @@
+/* Goldie Fishing */
+.gf-hero{ position:relative; text-align:center; padding:56px 20px 150px; color:#fff; overflow:hidden;
+  background:radial-gradient(circle at 75% 18%, rgba(255,255,255,.95) 0, rgba(255,250,220,.4) 9%, transparent 26%), linear-gradient(180deg,#2aa8f5 0%,#8fdcff 62%,#d6f5ff 100%); }
+.gf-hero::after{ content:''; position:absolute; left:-10%; right:-10%; bottom:-2px; height:130px;
+  background:radial-gradient(60px 60px at 60px 128px, #1f9fe0 98%, transparent) 0 -8px/120px 130px repeat-x, linear-gradient(transparent 62%, #1f9fe0 62%, #0f5fb4); }
+.gf-hero .icon{ width:136px; border-radius:30px; box-shadow:0 14px 30px rgba(94,55,25,.35); position:relative; z-index:1; }
+.logo-gf{ position:relative; z-index:1; margin:16px 0 4px; font-family:"Lilita One","Baloo 2",sans-serif; line-height:.95; }
+.logo-gf .l1{ display:block; font-size:clamp(44px,9vw,92px); color:#fff; text-shadow:0 .06em 0 #0d3f7e, 0 .12em 18px rgba(0,0,0,.2); }
+.logo-gf .l2{ display:inline-block; margin-top:.3em; font-size:clamp(22px,4.4vw,40px); color:#ffd23f; transform:rotate(-2deg); text-shadow:0 .06em 0 #a34a06; }
+.gf-hero .lead{ color:#0d3f7e; max-width:660px; margin:18px auto 0; position:relative; z-index:1; font-weight:700; }
+.gf-hero .btns{ position:relative; z-index:1; }
+.tall-shots{ display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+.tall-shots figure{ margin:0; }
+.tall-shots img{ display:block; width:100%; border-radius:22px; box-shadow:0 12px 30px rgba(0,0,0,.18); border:3px solid #ffcf5a; }
+.tall-shots figcaption{ text-align:center; font-size:15px; font-weight:700; color:var(--soft); margin-top:8px; }
