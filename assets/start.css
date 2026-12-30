@@ -1,0 +1,104 @@
+/* Golden Dog Games – Startseite */
+@font-face{ font-family:Outfit; font-weight:600; font-display:swap; src:url(fonts/outfit-600.woff2) format("woff2"); }
+@font-face{ font-family:Outfit; font-weight:800; font-display:swap; src:url(fonts/outfit-800.woff2) format("woff2"); }
+@font-face{ font-family:Nunito; font-weight:400; font-display:swap; src:url(fonts/nunito-400.woff2) format("woff2"); }
+@font-face{ font-family:Nunito; font-weight:700; font-display:swap; src:url(fonts/nunito-700.woff2) format("woff2"); }
+@font-face{ font-family:"Lilita One"; font-display:swap; src:url(fonts/lilita-one.woff2) format("woff2"); }
+:root{ --nacht:#0e1a36; --blau:#1d3a94; --gold:#f7b733; --creme:#fff6e3; --rot:#e2452f; --text:#22304f; --rand:clamp(20px,4.5vw,72px); color-scheme:light; }
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:90px; }
+body{ margin:0; background:var(--creme); color:var(--text); font:400 18px/1.6 Nunito,system-ui,sans-serif; }
+h1,h2,h3,p,figure{ margin:0; }
+h2,h3{ font-family:Outfit,system-ui,sans-serif; font-weight:800; line-height:1.05; letter-spacing:-.015em; color:var(--nacht); text-wrap:balance; }
+img{ max-width:100%; display:block; }
+a{ color:inherit; }
+:focus-visible{ outline:3px solid var(--gold); outline-offset:4px; border-radius:8px; }
+.sprung{ position:absolute; left:-999px; } .sprung:focus{ left:20px; top:12px; z-index:50; background:#fff; padding:10px 16px; }
+
+/* Kopf */
+.kopf{ position:sticky; top:0; z-index:20; display:flex; align-items:center; justify-content:space-between; gap:20px; height:78px; padding:0 var(--rand); background:var(--nacht); color:var(--creme); }
+.kopf .marke img{ width:auto; height:58px; }
+.kopf nav{ display:flex; gap:clamp(4px,1.4vw,18px); }
+.kopf nav a{ display:inline-flex; align-items:center; min-height:44px; padding:0 12px; font:600 17px Outfit,sans-serif; text-decoration:none; }
+.kopf nav a:hover{ color:var(--gold); }
+
+/* Aufmacher */
+.held{ position:relative; min-height:min(calc(100svh - 78px),860px); display:flex; align-items:flex-end; background:var(--nacht); color:#fff; overflow:hidden; }
+.held picture,.held picture img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 45%; }
+.held::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(14,26,54,0) 42%,rgba(14,26,54,.86) 100%); }
+.held .inhalt{ position:relative; z-index:1; padding:0 var(--rand) clamp(36px,6vw,72px); }
+.held h1{ font:400 clamp(58px,10vw,146px)/.88 "Lilita One",Outfit,sans-serif; color:#fff; white-space:nowrap; text-shadow:0 .045em 0 #b3471f,0 .1em .3em rgba(0,0,0,.35); }
+.held p{ font-size:clamp(18px,1.7vw,22px); line-height:1.5; max-width:34em; margin-top:18px; }
+.knoepfe{ display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+.store{ display:inline-flex; align-items:center; gap:11px; min-height:54px; padding:7px 20px 7px 16px; border-radius:13px; background:#000; color:#fff; border:1px solid rgba(255,255,255,.38); text-decoration:none; font:600 21px/1.05 Outfit,sans-serif; }
+.store small{ display:block; font-size:12px; margin-bottom:2px; }
+.store:hover{ background:#1c1c1c; }
+.zweit{ display:inline-flex; align-items:center; gap:10px; min-height:54px; padding:0 22px; border-radius:13px; border:0; background:var(--gold); color:var(--nacht); font:600 18px Outfit,sans-serif; text-decoration:none; cursor:pointer; }
+.zweit:hover{ background:#ffc95c; }
+
+/* Leitsatz */
+.satz{ background:var(--nacht); color:var(--creme); padding:clamp(56px,8vw,112px) var(--rand); display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:clamp(24px,5vw,80px); align-items:end; }
+.satz h2{ color:var(--gold); font-size:clamp(50px,9vw,132px); line-height:.92; letter-spacing:-.035em; }
+.satz p{ font-size:clamp(18px,1.6vw,21px); max-width:32em; }
+
+/* Spiele */
+.spiele{ padding:clamp(56px,8vw,110px) var(--rand); }
+.spiele > h2,.fest h2,.bald h2{ font-size:clamp(34px,4.6vw,60px); margin-bottom:clamp(22px,3vw,40px); }
+.buehne{ display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:clamp(16px,1.8vw,26px); }
+.spiel{ position:relative; display:flex; flex-direction:column; justify-content:flex-end; min-height:clamp(440px,42vw,580px); border-radius:28px; overflow:hidden; color:#fff; isolation:isolate; }
+.spiel .bild{ position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; }
+.spiel .unten{ padding:clamp(20px,2.2vw,34px); }
+.spiel h3{ font-size:clamp(28px,3vw,44px); color:inherit; }
+.spiel h3 a{ text-decoration:none; } .spiel h3 a::after{ content:""; position:absolute; inset:0; }
+.spiel h3 a:focus-visible{ outline:none; } .spiel:has(h3 a:focus-visible){ outline:4px solid var(--gold); outline-offset:4px; }
+.spiel p{ margin-top:8px; max-width:31em; font-size:17px; line-height:1.45; }
+.fakten{ display:block; margin-top:10px; font-weight:700; font-size:15px; }
+.spiel .store,.spiel .status{ position:relative; margin-top:16px; }
+.status{ display:inline-block; padding:9px 16px; border-radius:10px; font:600 16px Outfit,sans-serif; background:#fff; color:var(--nacht); }
+.s7{ grid-column:span 7; } .s5{ grid-column:span 5; } .s6{ grid-column:span 6; }
+.goldie{ background:#1583a8; } .goldie .bild,.fest .bild{ position:static; flex:1 1 240px; min-height:0; height:auto; object-position:50% 100%; }
+.goldie .unten{ background:#0c5f7e; }
+.mira{ background:linear-gradient(180deg,#ffb765,#ec7f3a); color:#3a1a05; justify-content:flex-start; }
+.mira .unten{ position:relative; z-index:1; }
+.mira .telefon{ width:min(66%,310px); margin:4px auto -46%; filter:drop-shadow(0 22px 30px rgba(90,35,0,.35)); }
+.puppy{ background:#5c9c36; } .puppy .bild{ object-position:50% 0; }
+.puppy::before{ content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(24,56,12,.0) 45%,rgba(24,56,12,.88) 78%); }
+.puppy .welpe{ position:absolute; z-index:-1; left:50%; top:9%; width:min(64%,330px); transform:translateX(-50%); -webkit-mask-image:linear-gradient(#000 66%,transparent 92%); mask-image:linear-gradient(#000 66%,transparent 92%); }
+.fishing{ background:#0a4f9e; display:grid; grid-template-columns:1fr minmax(0,54%); align-items:end; }
+.fishing .meer{ align-self:stretch; height:100%; width:100%; object-fit:cover; object-position:50% 45%; }
+
+/* Weihnachten */
+.fest{ background:#13214a; color:#eaf0ff; padding:clamp(56px,7vw,100px) var(--rand); } .fest h2{ color:#fff; }
+.fest .spiel{ min-height:clamp(380px,33vw,470px); } 
+.pip .unten{ background:#35244f; } .santa .unten{ background:#59335e; } .pip,.santa{ background:#35244f; }
+
+/* In Entwicklung */
+.bald{ position:relative; background:#0c0816; color:#ece2cf; padding:clamp(56px,7vw,100px) var(--rand); display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.35fr); gap:clamp(24px,5vw,80px); align-items:center; }
+.bald h2{ color:#ece2cf; margin-bottom:14px; } .bald h3{ color:#ff6a5c; font-size:clamp(30px,3.4vw,46px); margin-bottom:10px; }
+.bald img{ border-radius:16px; image-rendering:pixelated; } .bald .zweit{ margin-top:22px; background:#a1122a; color:#fff; } .bald .zweit:hover{ background:#c21d38; }
+
+/* Über uns: Goldie schaut über den Fussbereich */
+.ueber{ position:relative; padding:clamp(56px,8vw,110px) var(--rand) 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,420px); gap:clamp(24px,5vw,80px); align-items:end; overflow:hidden; }
+.ueber div{ padding-bottom:clamp(48px,7vw,96px); max-width:36em; } .ueber h2{ font-size:clamp(34px,4.6vw,60px); margin-bottom:18px; } .ueber p{ font-size:20px; } .ueber p+p{ margin-top:14px; }
+.ueber img{ width:100%; margin-bottom:-14%; }
+
+.fuss{ position:relative; background:var(--nacht); color:#cdd8f2; padding:44px var(--rand); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px 40px; font-size:16px; }
+.fuss nav{ display:flex; flex-wrap:wrap; gap:4px 24px; } .fuss a{ display:inline-flex; align-items:center; min-height:44px; text-decoration:none; } .fuss a:hover{ color:var(--gold); text-decoration:underline; } .fuss img{ height:52px; width:auto; }
+
+dialog{ border:0; padding:0; background:#000; border-radius:16px; width:min(1100px,94vw); max-width:none; overflow:visible; } dialog::backdrop{ background:rgba(6,12,28,.88); }
+dialog video{ display:block; width:100%; border-radius:16px; } dialog button{ position:absolute; right:0; top:-54px; min-height:44px; padding:0 18px; border:0; border-radius:10px; background:var(--creme); color:var(--nacht); font:600 16px Outfit,sans-serif; cursor:pointer; }
+
+@media (max-width:900px){
+  .satz,.bald,.ueber{ grid-template-columns:1fr; }
+  .s7,.s5,.s6{ grid-column:1/-1; } .spiel{ min-height:0; }
+  .goldie,.fest .spiel{ display:block; } .goldie .bild,.fest .bild{ aspect-ratio:16/10; }
+  .puppy{ min-height:560px; } .mira{ padding-bottom:0; } .mira .telefon{ width:62%; }
+  .ueber div{ padding-bottom:0; } .ueber img{ width:min(78%,340px); margin-inline:auto; }
+}
+@media (max-width:560px){
+  .kopf{ height:68px; padding:0 14px; gap:8px; } .kopf .marke img{ height:46px; } .kopf nav{ gap:0; } .kopf nav a{ padding:0 9px; font-size:16px; }
+  .held{ min-height:calc(100svh - 68px); } .held picture img{ object-position:50% 40%; }
+  .fishing{ display:block; } .fishing .meer{ height:300px; } .knoepfe > *{ flex:1 1 100%; justify-content:center; }
+  .fuss{ flex-direction:column; align-items:flex-start; }
+}
+@media (prefers-reduced-motion:reduce){ html{ scroll-behavior:auto; } }
