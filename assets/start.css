@@ -62,7 +62,7 @@ a{ color:inherit; }
 .goldie .unten{ background:#0c5f7e; } .rally,.rally .unten{ background:#8a3414; } .rally .bild{ object-position:50% 70%; } .fish,.fish .unten{ background:#0a4f9e; } .fish .bild{ object-position:50% 45%; }
 .mira{ background:linear-gradient(180deg,#ffb765,#ec7f3a); color:#3a1a05; justify-content:flex-start; }
 .mira .unten{ position:relative; z-index:1; }
-.mira .telefon{ width:min(66%,310px); margin:4px auto -46%; filter:drop-shadow(0 22px 30px rgba(90,35,0,.35)); }
+.mira .telefon{ flex:none; height:auto; width:min(66%,310px); margin:4px auto -46%; filter:drop-shadow(0 22px 30px rgba(90,35,0,.35)); }
 .puppy{ background:#5c9c36; } .puppy .bild{ object-position:50% 0; }
 .puppy::before{ content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(24,56,12,.0) 45%,rgba(24,56,12,.88) 78%); }
 .puppy .welpe{ position:absolute; z-index:-1; left:50%; top:9%; width:min(64%,330px); transform:translateX(-50%); -webkit-mask-image:linear-gradient(#000 66%,transparent 92%); mask-image:linear-gradient(#000 66%,transparent 92%); }
@@ -94,7 +94,7 @@ dialog video{ display:block; width:100%; border-radius:16px; } dialog button{ po
   .satz,.bald,.ueber{ grid-template-columns:1fr; }
   .s7,.s5,.s6,.s4{ grid-column:1/-1; } .spiel{ min-height:0; }
   .goldie,.fest .spiel{ display:block; } .goldie .bild,.fest .bild{ aspect-ratio:16/10; }
-  .puppy{ min-height:560px; } .mira{ padding-bottom:0; } .mira .telefon{ width:62%; }
+  .puppy{ min-height:560px; } .mira{ padding-bottom:0; } .mira .telefon{ width:62%; aspect-ratio:1/1.35; object-fit:cover; object-position:top; margin-bottom:0; }
   .ueber div{ padding-bottom:0; } .ueber img{ width:min(78%,340px); margin-inline:auto; }
 }
 @media (max-width:560px){
