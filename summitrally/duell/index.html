@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Summit Rally – Challenge</title>
+<meta name="description" content="A friend challenges you in Summit Rally. Can you beat the time?">
+<meta name="apple-itunes-app" content="app-id=6847196538">
+<meta property="og:title" content="Summit Rally – Can you beat my time?"><meta property="og:description" content="Open the challenge in the game and race your friend."><meta property="og:type" content="website"><meta property="og:url" content="https://goldendoggames.com/summitrally/duell/">
+<meta property="og:image" content="https://goldendoggames.com/summitrally/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#fff;background:linear-gradient(#17326e,#0a1430)}
+main{width:min(520px,100%);background:#0f1d42;border:2px solid #5fd07a;border-radius:22px;padding:32px 26px;text-align:center}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}.wer{margin:0;opacity:.85}.zeit{font-size:56px;font-weight:800;margin:14px 0 0;font-variant-numeric:tabular-nums}.ort{color:#ffd23f;font-weight:700;margin:4px 0 22px}
+a{display:block;text-decoration:none;font-weight:800;border-radius:14px;padding:16px;margin-top:12px}a:focus-visible{outline:3px solid #fff;outline-offset:3px}.auf{background:#fab72a;color:#3a2404}.store{background:#ffffff1f;color:#fff}.code{word-break:break-all;font:14px ui-monospace,Menlo,monospace;opacity:.7;margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+<h1 id="t">Challenge!</h1><p class="wer" id="w"></p><p class="zeit" id="z"></p><p class="ort" id="o"></p>
+<a class="auf" id="auf" href="#">Open in the game</a><a class="store" id="st" href="https://apps.apple.com/app/id6847196538">Get Summit Rally in the App Store</a><p class="code" id="c"></p>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search),T={
+    de:["Herausforderung!","Neue Strecke!"," fordert dich heraus"," hat eine Strecke gebaut","Ein Freund","Im Spiel öffnen","Summit Rally im App Store holen","Strecken-Code: "],
+    en:["Challenge!","New track!"," challenges you"," built a track","A friend","Open in the game","Get Summit Rally in the App Store","Track code: "],
+    fr:["Défi !","Nouvelle piste !"," te lance un défi"," a créé une piste","Un ami","Ouvrir dans le jeu","Télécharger Summit Rally sur l'App Store","Code de la piste : "],
+    es:["¡Desafío!","¡Pista nueva!"," te desafía"," ha creado una pista","Un amigo","Abrir en el juego","Consigue Summit Rally en el App Store","Código de pista: "],
+    it:["Sfida!","Nuova pista!"," ti sfida"," ha creato una pista","Un amico","Apri nel gioco","Scarica Summit Rally dall'App Store","Codice pista: "],
+    pt:["Desafio!","Nova pista!"," desafia você"," criou uma pista","Um amigo","Abrir no jogo","Baixe Summit Rally na App Store","Código da pista: "],
+    tr:["Meydan okuma!","Yeni pist!"," sana meydan okuyor"," bir pist yaptı","Bir arkadaş","Oyunda aç","Summit Rally'yi App Store'dan indir","Pist kodu: "],
+    id:["Tantangan!","Lintasan baru!"," menantangmu"," membuat lintasan","Seorang teman","Buka di game","Dapatkan Summit Rally di App Store","Kode lintasan: "],
+    ja:["挑戦状!","新コース!"," からの挑戦"," がコースを作りました","友だち","ゲームで開く","App StoreでSummit Rallyを入手","コースコード:"],
+    ko:["도전장!","새 트랙!"," 님의 도전"," 님이 트랙을 만들었어요","친구","게임에서 열기","App Store에서 Summit Rally 받기","트랙 코드: "]};
+  var l=(navigator.language||"en").slice(0,2),t=T[l]||T.en,$=function(i){return document.getElementById(i)};document.documentElement.lang=T[l]?l:"en";
+  var zeit=parseInt(q.get("t"),10)||0,bau=(q.get("b")||"").replace(/[^A-Za-z0-9]/g,"").slice(0,60),lev=(q.get("l")||"").replace(/[^a-z0-9-]/gi,"").slice(0,40),name=(q.get("n")||"").slice(0,20)||t[4];
+  var W={"alaska":"Alaska","alienbasis":["Ausserirdischen-Basis","Alien Base"],"alpen":["Alpen abgeschlossen","Alps completed"],"amazonas":["Amazonas","Amazon"],"anden":"Machu Picchu","antarktis":["Antarktis","Antarctica"],"asteroidenfeld":["Asteroidenfeld","Asteroid Field"],"atlantis":"Atlantis","australien":"Outback","badezimmer":["Badezimmer","Bathroom"],"bauernhof":["Bauernhof","Farm"],"bayou":"New Orleans","bergwerk":["Bergwerk","Old Mine"],"bienenstock":["Bienenstock","Beehive"],"bohnenranke":["Riesenbohnenranke","Giant Beanstalk"],"bowlingbahn":["Bowlingbahn","Bowling Alley"],"buecherwelt":["Bücherwelt","Book World"],"burgerladen":["Burgerladen","Burger Diner"],"canyonland":"Grand Canyon","casino":"Casino","china":["Chinesische Mauer","Great Wall"],"computer":["Im Computer","Inside the Computer"],"dinoland":["Dino-Land","Dino Land"],"dominobahn":["Dominobahn","Domino Run"],"drachenland":["Drachenland","Dragon Land"],"durchberg":["Durch den Berg","Through the Mountain"],"eisdiele":["Eisdiele","Ice Cream Parlor"],"eismond":["Eismond","Ice Moon"],"eisschloss":["Eisschloss","Ice Castle"],"elfenland":["Elfenland","Elf Land"],"filmstudio":["Filmstudio","Movie Studio"],"flipperkasten":["Flipperkasten","Pinball Machine"],"flughafen":["Flughafen","Airport"],"geisterschloss":["Geisterschloss","Haunted Castle"],"goetterberg":["Götterberg","Mountain of the Gods"],"griechenland":"Santorini","grossbaustelle":["Grossbaustelle","Construction Site"],"hafen":["Hafen","Harbour"],"hawaii":"Hawaii","himalaya":["Himalaya","Himalayas"],"himmelsinseln":["Himmelsinseln","Sky Islands"],"holland":["Niederlande","Netherlands"],"indien":"Agra","insektengarten":["Garten der Insekten","Insect Garden"],"inselhopping":["Inselhopping","Island Hopping"],"island":["Island","Iceland"],"japan":"Japan","kanada":["Kanada","Canada"],"kanalisation":["Kanalisation","The Sewers"],"kappadokien":["Kappadokien","Cappadocia"],"karibik":["Karibik","Caribbean"],"kueche":["Küche","Kitchen"],"kuehlschrank":["Kühlschrank","Inside the Fridge"],"madagaskar":["Madagaskar","Madagascar"],"marokko":["Marrakesch","Marrakesh"],"mars":"Mars","minigolf":["Minigolf","Mini Golf"],"mittelaltermarkt":["Mittelaltermarkt","Medieval Market"],"mond":["Mondfahrzeug","Moon Rover"],"mongolei":["Mongolei","Mongolia"],"monsterinsel":["Monsterinsel","Monster Island"],"musikwelt":["Musikwelt","Music World"],"neonstadt":"New York","neuseeland":["Neuseeland","New Zealand"],"norwegen":["Norwegen","Norway"],"orbit":["Orbit-Schienen","Orbit Rails"],"patagonien":["Patagonien","Patagonia"],"pazifikkueste":"Big Sur","petra":"Petra","piratenflotte":["Piratenflotte","Pirate Fleet"],"pixelwelt":["Pixelwelt","Pixel World"],"pyramide":["In der Pyramide","Inside the Pyramid"],"raumstation":["Raumstation","Space Station"],"ringplanet":["Ringplanet","Ringed Planet"],"rio":"Rio de Janeiro","ritterburg":["Ritterburg","Knight's Castle"],"roboterfabrik":["Roboterfabrik","Robot Factory"],"route66":"Route 66","ruinen":["Verwunschene Ruinen","Enchanted Ruins"],"rummelplatz":["Rummelplatz","Funfair"],"safaripark":["Safaripark","Safari Park"],"sahara":"Sahara","sandkasten":["Sandkasten","Sandbox"],"sanfrancisco":"San Francisco","savanne":"Serengeti","schachbrett":["Schachbrett","Chessboard"],"schatzkammer":["Schatzkammer","Treasure Vault"],"schottland":["Schottland","Scotland"],"schreibtisch":["Schreibtisch","Desktop"],"schrottplatz":["Schrottplatz","Scrapyard"],"schwarzesloch":["Schwarzes Loch","Black Hole"],"schwarzwald":["Schwarzwald","Black Forest"],"sibirien":["Baikalsee","Lake Baikal"],"skipiste":["Skipiste","Ski Slope"],"spielplatz":["Kinderspielplatz","Playground"],"spielzimmer":["Spielzimmer","Playroom"],"stadion":["Stadion-Arena","Stadium Arena"],"staumauer":["Staumauer","Dam"],"suessigkeitenland":["Süssigkeitenland","Candy Land"],"sushibar":["Sushi-Bar","Sushi Bar"],"thailand":"Bangkok","toskana":["Toskana","Tuscany"],"transsilvanien":["Transsilvanien","Transylvania"],"uhrwerk":["Uhrwerk","Clockwork"],"unterwasser":["Unterwasser","Underwater"],"victoriafaelle":["Victoriafälle","Victoria Falls"],"vulkan":["Vulkan","Volcano"],"wasserpark":["Wasserpark","Water Park"],"weihnachtswerkstatt":["Weihnachtswerkstatt","Christmas Workshop"],"wikingerdorf":["Wikingerdorf","Viking Village"],"wilderwesten":"Monument Valley","wohnzimmer":["Wohnzimmer","Living Room"],"wolkenstrasse":["Wolkenstrasse","Cloud Road"],"wuestenstadt":"Dubai","yucatan":"Chichén Itzá","zauberlabor":["Zauberlabor","Wizard's Lab"],"zirkus":["Zirkus","Circus"],"zugdaecher":["Zugdächer","Train Roofs"],"zwergenland":["Zwergenland","Dwarf Land"]};
+  function ort(x){var m=/^([a-z0-9]+?)-(\d+)$/.exec(x),k=m&&Object.prototype.hasOwnProperty.call(W,m[1])?W[m[1]]:"";return k?(typeof k=="string"?k:k[l=="de"?0:1])+" "+m[2]:""}
+  $("t").textContent=zeit>0?t[0]:t[1];$("w").textContent=name+(zeit>0?t[2]:t[3]);$("z").textContent=zeit>0?(zeit/100).toFixed(2)+" s":"";$("o").textContent=ort(lev);
+  $("auf").textContent=t[5];$("st").textContent=t[6];$("auf").href="summitrally://duell/"+location.search;if(bau)$("c").textContent=t[7]+bau;
+})();
+</script>
+</body>
+</html>
